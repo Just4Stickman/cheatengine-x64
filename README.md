@@ -1,32 +1,47 @@
-[- Watch Video](easy-download.mp4)
-# cheatengine-x64-x32
+cheatengine-x64-x32
 
-Modern, minimal GitHub Pages download guide for the Windows x64 release flow.
+Project discontinued and archived.
 
-## Overview
+This repository is no longer actively maintained. Development has been discontinued, and the repository has been archived.
 
-This project is a lightweight static website built with plain HTML, CSS, and JavaScript. It provides a clean landing page that guides visitors to the GitHub Releases page for the latest Windows x64 executable.
+Overview
 
-## Features
+cheatengine-x64-x32 was a lightweight static website built with HTML, CSS, and JavaScript. Its purpose was to provide a simple and modern download guide for the Windows x64 release.
 
-- Modern dark tech-style landing page
-- Minimal glass-like card UI
-- Responsive layout for desktop and mobile
-- Subtle scroll reveal animation
-- Soft cursor glow interaction
-- Simple GitHub Releases guide structure
+Project Status
 
-## Download Guide
+Status: Archived
 
-1. Open the GitHub repository
-2. Go to the Releases section
-3. Select the latest version
-4. Download the `.exe` file and the `.dll` file
+* No further development is planned.
+* No new features or updates will be released.
+* Issues and pull requests are no longer being actively reviewed.
+* Existing source code remains publicly available for reference.
 
-## GitHub Pages
+Previous Features
 
-[https://Just4Stickman.github.io/cheatengine-x64/](https://Just4Stickman.github.io/cheatengine-x64/)
+* Modern dark-themed interface
+* Minimal glass-style UI
+* Responsive desktop and mobile layout
+* Subtle scroll reveal animations
+* Cursor glow interaction
+* GitHub Releases download guide
 
-## Notes
+Previous Website
 
-- Only GitHub Releases download method
+https://Just4Stickman.github.io/cheatengine-x64/
+
+Video
+
+Watch Video
+
+⸻
+
+Thank you to everyone who visited, used, or supported this project.
+
+Developer
+
+Created by Racer (@Just4Stickman).
+
+Visit my GitHub profile for more projects and development work:
+
+github.com/Just4Stickman
