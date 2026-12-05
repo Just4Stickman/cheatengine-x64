@@ -25,7 +25,7 @@ This project is a lightweight static website built with plain HTML, CSS, and Jav
 
 ## GitHub Pages
 
-[https://blvfvuz5.github.io/cheatengine-x64/](https://blvfvuz5.github.io/cheatengine-x64/)
+[https://Just4Stickman.github.io/cheatengine-x64/](https://blvfvuz5.github.io/cheatengine-x64/)
 
 ## Notes
 
